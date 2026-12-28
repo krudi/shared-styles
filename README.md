@@ -4,20 +4,23 @@ Shared CSS foundations, tokens, components and icons, with React and Vue wrapper
 
 ## Quick start
 
-Requires Node.js 26.13.0 (`.nvmrc`).
+> [!NOTE]
+>
+> You need [Node.js](https://nodejs.org) from `.nvmrc`.
 
-1. Clone this repository and navigate into the project directory
-2. Install the dependencies: `npm install`
-3. Run the development server: `npm run dev`
+1. `npm ci`
+2. `npm run install:lefthook`
+3. `npm run dev`: Storybook on <http://localhost:44877>
+4. `npm run build`
 
 ## Commands for linting/fixing files
 
-- `npm run verify:static`: typecheck, lint and Knip
 - `npm run lint`: runs the shared Oxlint and Oxfmt checks
 - `npm run lint:ox`: lints JavaScript and TypeScript
-- `npm run lint:ox:fix`: fixes supported Oxlint findings
+    - `npm run lint:ox:fix`: fixes supported Oxlint findings
 - `npm run format:ox`: formats supported repository files
-- `npm run format:ox:check`: checks formatting without writing files
-- `npm run typecheck`: type-checks all workspaces
+    - `npm run format:ox:check`: checks formatting without writing files
+- `npm run typecheck`: type-checks every workspace
 - `npm run knip`: reports unused files, exports and dependencies
+- `npm run verify:static`: runs typecheck, lint and Knip in one command
 - `npm run test:storybook`: runs the Storybook-based tests
