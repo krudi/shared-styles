@@ -6,7 +6,7 @@ Shared CSS foundations, tokens, components and icons, with React and Vue wrapper
 
 > [!NOTE]
 >
-> You need [Node.js](https://nodejs.org) from `.nvmrc`.
+> **Before you start**, install [Node.js](https://nodejs.org), version from `.nvmrc`.
 
 1. `npm ci`
 2. `npm run install:lefthook`
